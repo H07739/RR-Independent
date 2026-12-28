@@ -1,17 +1,17 @@
 [
   {
-    "tag_name": "v0.17",
-    "versionCode": 17,
+    "tag_name": "v0.18",
+    "versionCode": 18,
     "draft": false,
-    "published_at": "2026-12-28T09:05:26.158Z",
+    "published_at": "2026-12-28T09:12:05.396Z",
     "assets": [
       {
-        "id": 957362908,
-        "name": "RR-Independent-0.17.apk",
-        "browser_download_url": "https://github.com/H07739/RR-Independent/releases/download/v0.17/RR-Independent-0.17.apk",
-        "size": 94232687,
+        "id": 957390474,
+        "name": "RR-Independent-0.18.apk",
+        "browser_download_url": "https://github.com/H07739/RR-Independent/releases/download/v0.18/RR-Independent-0.18.apk",
+        "size": 94232690,
         "state": "uploaded",
-        "digest": "sha256:b9ed2e130d8c9c5d01f06376364cdb49d692598004b9d0295526b57bc6e280c4"
+        "digest": "sha256:cc86fdc16e4176c580480fc46c739123e66830dda03ca00d5e8f0f9694366139"
       }
     ]
   }
