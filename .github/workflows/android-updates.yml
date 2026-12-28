@@ -1,0 +1,30 @@
+name: Verify Android update
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+  schedule:
+    - cron: '27 */6 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rr-android-updates
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    if: github.repository == 'H07739/RR-Independent' && github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Verify signed APK, refresh feed and keep the latest release
+        uses: actions/github-script@ed597411d8f924073f98dfc5c65a23a2325f34cd # v8
+        with:
+          script: |
+            await require('./tools/updates/publish.cjs')({github,context,core});
